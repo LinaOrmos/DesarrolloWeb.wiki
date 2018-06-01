@@ -11,7 +11,7 @@ Para los usuarios de Windows o incluso de otros SO existe una alternativa novedo
 CodePen nos permite escribir código HTML, CSS y JavaScript con previsualización en tiempo real. Entre otra de sus ventajas está que al estar enfocado en componentes; nos facilita la programación de aplicaciones web como formularios. A diferencia de GitHub; CodePen está enfocado en el desarrollo web y nos permite acceder a servicios adicionales para poder colaborar de manera más sencilla, tecnológica y profesional.
 Al igual que GitHub, ofrece modalidades premium para poder mantener el código confidencial 
 
-En conclusión react es una librería que facilita el trabajo de la programación web referente al Front-End. A pesar de que no es la única es una de las preferidas entre los desarrolladores al igual que otras librerías como AngularJS. La principal problemática estaría en la optimización del código pues al ser una librería con un alto contenido de métodos y herencias; puede reducir nuestro tiempo de carga. Vale la pena adentrarse el dominio del empleo de estas librerías de JavaScript.
+En conclusión react es una librería que facilita el trabajo de la programación web referente al Front-End. A pesar de que no es la única es una de las preferidas entre los desarrolladores al igual que otras librerías como AngularJS. La principal problemática estaría en la optimización del código pues al ser una librería con un alto contenido de métodos y herencias; puede aumentar nuestro tiempo de carga. Vale la pena adentrarse el dominio del empleo de estas librerías de JavaScript.
 
 Referencias:
 
