@@ -1,4 +1,4 @@
-![](https://www.facebook.com/147952832568582/photos/a.147954405901758.1073741828.147952832568582/170647116965820/?type=3)
+![](https://scontent.fmex2-1.fna.fbcdn.net/v/t1.0-9/33041374_170647120299153_1592667254535749632_n.png?_nc_cat=0&oh=44a74c8a46de7a8bdd4acf320b028372&oe=5B84F1D5)
 
 Hoy en día el mundo digital cobra cada vez más fuerza y es un requerimiento para las empresas actualizarse y llevar sus productos y servicios a las diferentes plataformas a las cuales se puede acceder mediante el Internet.
 
