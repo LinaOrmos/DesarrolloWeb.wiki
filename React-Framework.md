@@ -1,6 +1,6 @@
 ![](https://scontent.fmex2-1.fna.fbcdn.net/v/t1.0-9/34053982_173137056716826_6156309807444787200_n.png?_nc_cat=0&oh=c645e8391d6682decc22115000d8e583&oe=5BB80975)
 
-React es una librería de JavaScript para construir interfaces de usuario; es una herramienta que nos permite crear diseños UIs (Interfaces de usuario) de manera sencilla. React eficientemente actualiza y renderiza los componentes cuando son actualizados;
+React es una librería de JavaScript para construir interfaces de usuario; es una herramienta que nos permite crear diseños UIs (Interfaces de usuario) de manera sencilla. React eficientemente actualiza y renderiza los componentes cuando son modificados;
 Javascript es opcional y no es requerido para utilizar React.
 La programación está orientada en componentes que nos permiten modificar el diseño de la página de una manera más eficiente ya que esta librería cuenta con funciones que automatizan buena parte de los parámetros modificados lo cual nos ahorra tiempo a la hora de programar.
 
